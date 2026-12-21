@@ -1,0 +1,15 @@
+-rootPath
+C:/Users/Liuzi/Desktop/Proj/IndustrialMonitor
+-cmake-output
+-output-file
+C:/Users/Liuzi/Desktop/Proj/IndustrialMonitor/build/Desktop_Qt_6_10_3_MSVC2022_64bit-Debug/.qt/qml_imports/appIndustrialMonitor_conf.cmake
+-importPath
+C:/Users/Liuzi/Desktop/Proj/IndustrialMonitor/build/Desktop_Qt_6_10_3_MSVC2022_64bit-Debug
+-importPath
+C:/Users/Liuzi/Desktop/Proj/IndustrialMonitor/build/Desktop_Qt_6_10_3_MSVC2022_64bit-Debug/IndustrialMonitor
+-importPath
+D:/QtCreator/Qt6/6.10.3/msvc2022_64/qml
+-qrcFiles
+C:/Users/Liuzi/Desktop/Proj/IndustrialMonitor/build/Desktop_Qt_6_10_3_MSVC2022_64bit-Debug/.qt/rcc/qmake_IndustrialMonitor.qrc
+C:/Users/Liuzi/Desktop/Proj/IndustrialMonitor/build/Desktop_Qt_6_10_3_MSVC2022_64bit-Debug/.qt/rcc/appIndustrialMonitor_raw_qml_0.qrc
+C:/Users/Liuzi/Desktop/Proj/IndustrialMonitor/build/Desktop_Qt_6_10_3_MSVC2022_64bit-Debug/.qt/rcc/appIndustrialMonitor_raw_qml_0_extra_qmldirs.qrc

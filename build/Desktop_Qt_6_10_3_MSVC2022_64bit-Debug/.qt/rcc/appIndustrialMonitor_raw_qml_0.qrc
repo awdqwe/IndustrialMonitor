@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/IndustrialMonitor/">
+    <file alias="qml/Main.qml">C:/Users/Liuzi/Desktop/Proj/IndustrialMonitor/qml/Main.qml</file>
+  </qresource>
+</RCC>
+

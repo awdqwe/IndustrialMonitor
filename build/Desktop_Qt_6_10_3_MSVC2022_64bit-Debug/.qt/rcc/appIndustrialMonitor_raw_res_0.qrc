@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/IndustrialMonitor/">
+    <file alias="images/logo.png">C:/Users/Liuzi/Desktop/Proj/IndustrialMonitor/images/logo.png</file>
+  </qresource>
+</RCC>
+

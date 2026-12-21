@@ -1,0 +1,80 @@
+一、环境准备
+确保安装编译器和Git
+    >cl
+        用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35228 版
+        版权所有(C) Microsoft Corporation。保留所有权利。
+
+        用法: cl [ 选项... ] 文件名... [ /link 链接选项... ]
+
+    >cmake --version
+        cmake version 3.31.6-msvc6
+
+        CMake suite maintained and supported by Kitware (kitware.com/cmake).
+
+    >git --version
+        git version 2.54.0.windows.1
+
+确保安装 Qt 6.10.3 MSVC 2022 64-bit
+    Qt Creator -> 首选项 -> 构建套件 -> Qt 6.10.3 MSVC 2022 64-bit
+
+配置C++17和CMake 
+    set(CMAKE_CXX_STANDARD 17)
+    set(CMAKE_CXX_STANDARD_REQUIRED ON)
+    set(CMAKE_CXX_EXTENSIONS OFF)
+
+创建项目确保编译运行
+
+二、编辑工程目录
+    IndustrialMonitor/
+    ├── CMakeLists.txt
+    ├── src/
+    │   ├── main.cpp
+    │   ├── model/
+    │   ├── network/
+    │   └── service/
+    ├── qml/
+    │   ├── Main.qml
+    │   ├── pages/
+    │   └── components/
+    ├── resources/
+    ├── build/
+    └── .qtcreator/
+
+三、创建Qt工程
+创建Qt工程
+
+修改 CMakeLists.txt:
+    Main.qml -> qml/Main.qml 
+    main.cpp -> src/main.cpp
+
+    set(CMAKE_CXX_STANDARD 17) ->   set(CMAKE_CXX_STANDARD 17)
+                                    set(CMAKE_CXX_STANDARD_REQUIRED ON)
+                                    set(CMAKE_CXX_EXTENSIONS OFF)
+
+四、编辑主界面
+编辑 qml/Main.qml
+
+五、C++ 设备数据模型（Qt Model/View）
+创建
+    src/model/
+    ├── DeviceInfo.h
+    ├── DeviceModel.h
+    └── DeviceModel.cpp
+
+六、C++ QML 交互
+用 Qt 的 QQmlContext 将 C++ 对象暴露给 QML
+
+main.cpp:
+    #include "model/DeviceModel.h"
+    #include <QQmlContext>
+
+在创建 QQmlApplicationEngine 之后、加载 QML 之前，添加：
+    DeviceModel deviceModel;
+    engine.rootContext()->setContextProperty(
+        "deviceModel",
+        &deviceModel
+    );
+
+七、实现数据动态刷新
+使用 Q_INVOKABLE 允许 QML 调用 C++ 成员函数
+创建模拟数据定时器让设备数据每秒更新一次

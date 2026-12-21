@@ -1,0 +1,16 @@
+-I
+C:/Users/Liuzi/Desktop/Proj/IndustrialMonitor/build/Desktop_Qt_6_10_3_MSVC2022_64bit-Debug
+-I
+C:/Users/Liuzi/Desktop/Proj/IndustrialMonitor/build/Desktop_Qt_6_10_3_MSVC2022_64bit-Debug/IndustrialMonitor
+-I
+C:/Users/Liuzi/Desktop/Proj/IndustrialMonitor/build/Desktop_Qt_6_10_3_MSVC2022_64bit-Debug
+-I
+D:/QtCreator/Qt6/6.10.3/msvc2022_64/qml
+--resource
+C:/Users/Liuzi/Desktop/Proj/IndustrialMonitor/build/Desktop_Qt_6_10_3_MSVC2022_64bit-Debug/.qt/rcc/qmake_IndustrialMonitor.qrc
+--resource
+C:/Users/Liuzi/Desktop/Proj/IndustrialMonitor/build/Desktop_Qt_6_10_3_MSVC2022_64bit-Debug/.qt/rcc/appIndustrialMonitor_raw_qml_0.qrc
+--resource
+C:/Users/Liuzi/Desktop/Proj/IndustrialMonitor/build/Desktop_Qt_6_10_3_MSVC2022_64bit-Debug/.qt/rcc/appIndustrialMonitor_raw_qml_0_extra_qmldirs.qrc
+--module
+IndustrialMonitor
