@@ -1,6 +1,0 @@
-module IndustrialMonitor
-typeinfo appIndustrialMonitor.qmltypes
-prefer :/qt/qml/IndustrialMonitor/
-Main 254.0 qml/Main.qml
-depends QtQuick
-
