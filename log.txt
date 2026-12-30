@@ -78,3 +78,8 @@ main.cpp:
 七、实现数据动态刷新
 使用 Q_INVOKABLE 允许 QML 调用 C++ 成员函数
 创建模拟数据定时器让设备数据每秒更新一次
+
+八、实现网路通信
+src/network/
+├── TcpClient.h # 声明 TCP 客户端类
+└── TcpClient.cpp # 实现连接、断开和连接状态管理

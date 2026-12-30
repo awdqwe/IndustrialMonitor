@@ -27,12 +27,9 @@ int main(int argc, char *argv[]) {
     timer.start(1000);
 
     // 加载QML
-    QObject::connect(
-        &engine,
-        &QQmlApplicationEngine::objectCreationFailed,
-        &app,
-        []() { QCoreApplication::exit(-1); },
-        Qt::QueuedConnection);
+    QObject::connect(&engine, &QQmlApplicationEngine::objectCreationFailed, &app, []() {
+         QCoreApplication::exit(-1); 
+        }, Qt::QueuedConnection);
     engine.loadFromModule("IndustrialMonitor", "Main");
 
     return QGuiApplication::exec();

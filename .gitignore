@@ -1,0 +1,10 @@
+# 构建目录
+build/
+build-*/
+
+# Qt Creator 用户配置
+.qtcreator/
+*.user
+
+# 日志
+log.txt

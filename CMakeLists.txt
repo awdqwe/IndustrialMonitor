@@ -15,13 +15,20 @@ qt_add_executable(appIndustrialMonitor # qt_add_executable() 创建C++的程序
     src/model/DeviceInfo.h
     src/model/DeviceModel.h
     src/model/DeviceModel.cpp
+    src/network/TcpClient.h
+    src/network/TcpClient.cpp
 )
 qt_add_qml_module(appIndustrialMonitor # qt_add_qml_module() 将QML文件加入QML模块
     URI IndustrialMonitor
     QML_FILES
         qml/Main.qml
+        SOURCES src/network/tcpclient.h src/network/tcpclient.cpp
 )
-
+add_custom_target(project_docs SOURCES
+    README.md
+    LICENSE
+    log.txt
+)
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.
 # If you are developing for iOS or macOS you should consider setting an
 # explicit, fixed bundle identifier manually though.
